@@ -20,7 +20,7 @@ RecyclebinControlPanelView = layout.wrap_form(
 
 try:
     from plone.restapi.controlpanels import RegistryConfigletPanel
-    from plone.restapi.interfaces import IControlpanelLayer
+    from zope.interface import Interface as IControlpanelLayer
 except ImportError:
     pass
 else:
