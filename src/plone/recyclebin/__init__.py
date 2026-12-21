@@ -5,7 +5,7 @@ from zope.i18nmessageid import MessageFactory
 import logging
 
 
-__version__ = "1.0.0a2+sparknet.1"
+__version__ = "1.0.0a2+sparknet.2"
 
 PACKAGE_NAME = "plone.recyclebin"
 
