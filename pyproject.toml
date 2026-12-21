@@ -59,6 +59,7 @@ Tracker = "https://github.com/plone/plone-recyclebin/issues"
 
 [project.entry-points."plone.autoinclude.plugin"]
 target = "plone"
+module = "plone.recyclebin"
 
 [tool.uv]
 managed = false
